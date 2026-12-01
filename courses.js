@@ -67,13 +67,12 @@ window.COURSES = [
   {
     "id": "black-body-literature-science-film",
     "title": "The Black Body in Literature, Science, and Film",
-    "number": "AFCA 2807",
-    "previousTitle": "Bitter Grapes: The Black Cultural History of Wine in South Africa",
+    "number": "AFCA 2807 / ENGL 2903",
     "faculty": "Leslie Wingard Cunningham",
     "department": "English",
     "program": "Africana Studies",
     "commitment": "confirmed",
-    "description": "Examines structural violence, labor exploitation, toxicology, bodily trauma, fetal alcohol syndrome, and environmental racism.",
+    "description": "What do a sculpture made of sugar, a contaminated water tap, a movie about cloning, and a stage play to guide women and girls all have in common? They are all crime scenes, test tubes, and canvases for understanding the Black body. This class bridges the humanities and the natural sciences. We explore Black fiction, theater, film and visual art while also learning about analytical science techniques.",
     "term": "Winter 2027",
     "pilot": "Winter 2027 pilot",
     "fys": false,
@@ -82,7 +81,9 @@ window.COURSES = [
       "Cultures and Contexts",
       "Historical Perspectives"
     ],
-    "syllabus": null
+    "syllabus": null,
+    "capacity": "19",
+    "credits": 3
   },
   {
     "id": "health-inequality-medical-sociology",
