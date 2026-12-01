@@ -351,10 +351,11 @@ window.PLAN = [
         "slug": "speaker",
         "q": "Who is speaking, and when?",
         "body": [
-          "Keith Wailoo of Princeton University, during winter term."
+          "Lisa B. Thompson of the University of Texas at Austin: a reading of her choreopoem with a talkback, in the Johnson Theater, funded by the Teagle grant."
         ],
         "decide": [
-          "Date and format of the visit"
+          "Confirm March 5",
+          "Cost and logistics"
         ]
       }
     ]
